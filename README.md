@@ -15,11 +15,4 @@ A (self-described) N00b TA and CG Artist — building effects, shaders, and the 
 
 ---
 
-## Interests
-
-`C++` · `HLSL` · `Unreal Engine` · `Nanite` · `Substrate` · `Ray Marching` · `Tone Mapping`
-`Niagara` · `Houdini` · `Python Tooling` · `Unity URP` · `Neural Rendering`
-
----
-
 > Play what you love; make what you want to play.
