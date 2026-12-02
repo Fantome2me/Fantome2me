@@ -2,7 +2,7 @@
   <img src="assets/banner-portrait.jpg" width="60%" alt="Sakura bloom — desktop wallpaper" />
 </p>
 
-# 🎮 Fan2me
+# 🎮 Fan2me 屁歪
 
 **Technical Artist · Real-time Rendering · UE**
 
